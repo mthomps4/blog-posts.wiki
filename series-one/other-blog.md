@@ -1,6 +1,6 @@
 # Test Blog
 
-![Super-Matt](Super-Matt.JPG)
+![Super-Matt](./assets/Super-Matt.JPG)
 
 asdf
 asdf
